@@ -1,0 +1,11 @@
+{
+    "lookback": 12,
+    "forecast_horizon": 1,
+    "sampling_interval_minutes": 5,
+    "train_ratio": 0.8,
+    "normalization": "MinMaxScaler fitted on training observations only",
+    "segments": 4,
+    "training_observations_before_sequences": 3537,
+    "scaler_min": 0.0005788803100585938,
+    "scaler_max": 0.004787707235664129
+}
